@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 
 const STRAPI_URL = (
-  import.meta.env.VITE_STRAPI_URL || "http://localhost:1337"
+  import.meta.env.VITE_API_URL || "http://localhost:1337"
 ).replace(/\/$/, "");
 
 const serviceDefinitions = [
